@@ -50,16 +50,13 @@ optional = true
 version = "0.6.2"
 features = [ "std",]
 
-[dependencies.zeroshot-workspace-hack]
-path = "../../workspace-hack"
-
 [dev-dependencies.tao]
 version = "0.34.0"
-path = "../tao"
+git = "https://github.com/cyrup-ai/tao"
 
 [dev-dependencies.wgpu]
 version = "26.0.1"
-path = "../wgpu/wgpu"
+git = "https://github.com/cyrup-ai/wgpu"
 
 [target."cfg(any(target_os = \"linux\", target_os = \"dragonfly\", target_os = \"freebsd\", target_os = \"openbsd\", target_os = \"netbsd\"))".dependencies]
 percent-encoding = "2"
@@ -175,14 +172,14 @@ default-features = false
 features = [ "std", "objc2-core-foundation", "NSApplication", "NSButton", "NSControl", "NSEvent", "NSWindow", "NSView", "NSPasteboard", "NSPanel", "NSResponder", "NSOpenPanel", "NSSavePanel", "NSMenu",]
 
 [target."cfg(target_os = \"android\")".dependencies.html5ever]
-path = "../html5ever/html5ever"
+git = "https://github.com/cyrup-ai/html5ever"
 
 [target."cfg(target_os = \"android\")".dependencies.kuchiki]
 package = "kuchikiki"
-path = "../kuchikiki"
+git = "https://github.com/cyrup-ai/kuchikiki"
 
 [target."cfg(target_os = \"android\")".dependencies.tao-macros]
-path = "../tao/tao-macros"
+git = "https://github.com/cyrup-ai/tao"
 
 [target.x86_64-unknown-linux-gnu.dependencies.gdkx11]
 version = "0.18.2"
